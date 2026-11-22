@@ -1,6 +1,6 @@
 ---
 File: 20261106_121007_Fucshia micro environment.jpeg
-Title: Fucshia micro environment
+Title: Fuchsia micro environment
 FileSize: 5.2 MB
 Software: 27.2
 Description: Shot on !Camera | Deakins
