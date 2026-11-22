@@ -80,3 +80,8 @@ We saw a bit of Kaikōura peninsula before driving back to Christchurch.
 Last day already! Time passes fast. We gave back the van in the morning, put the backpacks in the hostel and go visit Christchurch. We had really bad weather so we couldn't see much - we had lunch in the riverside and then visited some of the old college buildings, galleries and museums.
 
 Time to say goodbye - we were really tired after this trip, but it was really really cool to see everyone and to see the whole South Island. Thanks for coming to visit us and we will see you again in the other side of the world ❤️🌍
+
+<div>
+  <img width="100%" style="border: 1px solid var(--inkColor);" src="/assets/images/logbook/2026-10-13-mapa-mama.jpg" alt="Decorated roadtrip map"/>
+  <span style="color: var(--disabledColor); font-size: 0.85em;">Mom's map is now full of memories to remember from the trip.</span>
+</div>
