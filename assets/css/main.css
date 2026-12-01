@@ -200,6 +200,7 @@ ul.gallery {
 	font-size: 0.725em;
 
 	border-width: 0.35em;
+	border-color: #666;
 	border-style: ridge;
 	background-color: #ddd;
 
@@ -252,6 +253,7 @@ ul.gallery {
 	padding: 0.5em;
 	font-weight: 700;
 	border-style: outset;
+	border-color: #666;
 	border-width: 4px;
 	background-color: #ddd;
 	color: black;
