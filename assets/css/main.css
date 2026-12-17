@@ -14,6 +14,7 @@
 
 :root {
 	font-family: MPLUS1, sans-serif;
+	color-scheme: only light; // Avoids automatic dark mode
 	--numcolumns: 1; // Mobile first
 }
 
